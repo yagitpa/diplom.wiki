@@ -60,3 +60,28 @@ curl -X POST http://localhost:8080/register \
     "phone": "+7 (999) 123-45-67",
     "role": "USER"
   }'
+```
+
+#### Создание объявления (с картинкой)
+```bash
+curl -X POST http://localhost:8080/ads \
+  -u user@example.com:password \
+  -F "properties={\"title\":\"Ноутбук\",\"price\":50000,\"description\":\"Почти новый\"};type=application/json" \
+  -F "image=@/path/to/image.jpg"
+```
+
+#### Обновление аватара
+```bash
+curl -X PATCH http://localhost:8080/users/me/image \
+  -u user@example.com:password \
+  -F "image=@/path/to/avatar.jpg"
+```
+
+### Коды ответов
+- `200 OK` — успешное выполнение (`GET`, `PATCH`, `POST`, кроме создания)
+- `201 Created` — успешное создание (`POST /ads`, `/register`)
+- `204 No Content` — успешное удаление (`DELETE`)
+- `400 Bad Request` — ошибка валидации или конфликт (например, пользователь уже существует)
+- `401 Unauthorized` — отсутствует или неверная аутентификация
+- `403 Forbidden` — недостаточно прав (попытка изменить чужой ресурс)
+- `404 Not Found` — ресурс не найден

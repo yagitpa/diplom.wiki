@@ -13,7 +13,7 @@
 ## Основные компоненты
 
 ### UML-диаграмма архитектуры проекта
-[![Advertisement Platform User-2026-02-27-021357.png](https://s10.iimage.su/s/27/th_gSiQBJWxwEhciAl6nnOEBA7IUYZHPSF1n9qy6pl4N.png)](https://iimg.su/i/SiQBJW)
+![UML](https://s10.iimage.su/s/27/th_gSiQBJWxwEhciAl6nnOEBA7IUYZHPSF1n9qy6pl4N.png)
 
 ### Безопасность
 - Используется **Spring Security** с **Basic Authentication**.

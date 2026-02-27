@@ -8,11 +8,11 @@
 2. Создайте базу данных (например, `ads_db`) и пользователя.
 
 3. Скопируйте `application.properties` и отредактируйте параметры подключения к БД:
-   ```properties
-   spring.datasource.url=jdbc:postgresql://localhost:5432/ads_db
-   spring.datasource.username=postgres
-   spring.datasource.password=12345
-   ```
+```properties
+spring.datasource.url=jdbc:postgresql://localhost:5432/ads_db
+spring.datasource.username=postgres
+spring.datasource.password=12345
+```
 4. Соберите приложение:
 ```bash
 mvn clean package

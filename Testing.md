@@ -4,7 +4,7 @@
 mvn clean test
 ```
 
-##Структура тестов
+## Структура тестов
 - `src/test/java/ru/skypro/homework/service/` — юнит-тесты сервисов с использованием моков.
 - `src/test/java/ru/skypro/homework/controller/` — интеграционные тесты контроллеров, которые поднимают контекст Spring и проверяют реальные HTTP-запросы/ответы.
 - `src/test/java/ru/skypro/homework/repository/` — тесты репозиториев, проверяющие корректность работы JPA-запросов.
